@@ -1,0 +1,156 @@
+/*
+  Fynish Design System — tokens v1 (landing)
+  Mesmos valores de src/ui/index.css (app) e do export "Fynish Landing" do Claude Design.
+  Ao mudar um token no app, mude aqui também.
+
+  Rampas cruas (--gray-*, --indigo-*, ...) existem para definir os tokens semânticos;
+  a landing usa algumas direto porque o design faz isso (ex.: --indigo-300 nos rótulos).
+*/
+:root {
+  /* Rampas */
+  --black: #000000;
+  --gray-975: #0A0A0C;
+  --gray-950: #0E0E11;
+  --gray-925: #131316;
+  --gray-900: #18181C;
+  --gray-850: #1E1E23;
+  --gray-800: #26262C;
+  --gray-700: #343439;
+  --gray-600: #47474D;
+  --gray-500: #6E6E76;
+  --gray-400: #8E8E96;
+  --gray-300: #A6A6AE;
+  --gray-200: #C7C7CD;
+  --gray-100: #E4E4E8;
+  --gray-50: #F2F2F5;
+  --white: #FFFFFF;
+  --indigo-700: #3D3FA3;
+  --indigo-600: #4A4DD1;
+  --indigo-500: #5A67F0;
+  --indigo-400: #7C87F5;
+  --indigo-300: #A3ABF8;
+  --indigo-200: #CBD0FB;
+  --emerald-600: #1F9C74;
+  --emerald-500: #31B98A;
+  --emerald-400: #4FCE9F;
+  --amber-600: #B87A1E;
+  --amber-500: #E8A23D;
+  --amber-400: #F0BA6C;
+  --red-600: #B23A3F;
+  --red-500: #E5484D;
+  --red-400: #EE7A7E;
+
+  /* Superfícies */
+  --surface-canvas: var(--gray-975);
+  --surface-base: var(--gray-950);
+  --surface-card: var(--gray-925);
+  --surface-card-hover: var(--gray-900);
+  --surface-raised: var(--gray-850);
+  --surface-overlay: var(--gray-850);
+  --surface-sunken: var(--black);
+
+  /* Bordas */
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-default: rgba(255, 255, 255, 0.10);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-focus: var(--indigo-500);
+
+  /* Texto */
+  --text-primary: var(--gray-50);
+  --text-secondary: var(--gray-300);
+  --text-tertiary: var(--gray-500);
+  --text-muted: var(--gray-400);
+  --text-disabled: var(--gray-700);
+  --text-inverse: var(--gray-975);
+
+  /* Acento e status */
+  --accent-primary: var(--indigo-500);
+  --accent-primary-hover: var(--indigo-400);
+  --accent-primary-active: var(--indigo-600);
+  --accent-primary-muted: rgba(90, 103, 240, 0.14);
+  --accent-primary-border: rgba(90, 103, 240, 0.35);
+  --progress-positive: var(--emerald-500);
+  --progress-positive-muted: rgba(49, 185, 138, 0.14);
+  --attention: var(--amber-500);
+  --attention-muted: rgba(232, 162, 61, 0.14);
+  --danger: var(--red-500);
+  --danger-muted: rgba(229, 72, 77, 0.14);
+  --overlay-scrim: rgba(6, 6, 8, 0.72);
+
+  /* Específicos da landing (vidros e bordas que o design escrevia direto no CSS) */
+  --progress-positive-border: rgba(49, 185, 138, 0.35);
+  --progress-positive-strong: rgba(49, 185, 138, 0.45);
+  --attention-border: rgba(232, 162, 61, 0.45);
+  --attention-strong: rgba(232, 162, 61, 0.55);
+  --surface-glass-header: rgba(10, 10, 12, 0.8);
+  --surface-glass-raised: rgba(30, 30, 35, 0.92);
+
+  /* Tipografia */
+  --font-sans: 'Inter Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, 'SF Mono', Menlo, monospace;
+  --text-2xs: 11px;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 15px;
+  --text-lg: 16px;
+  --text-xl: 18px;
+  --text-2xl: 20px;
+  --text-3xl: 24px;
+  --text-4xl: 28px;
+  --text-5xl: 34px;
+  --text-6xl: 44px;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+  --leading-none: 1;
+  --leading-tight: 1.2;
+  --leading-snug: 1.35;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+  --tracking-tighter: -0.04em;
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.02em;
+  --tracking-wider: 0.06em;
+
+  /* Espaçamento */
+  --space-1: 2px;
+  --space-2: 4px;
+  --space-3: 6px;
+  --space-4: 8px;
+  --space-5: 12px;
+  --space-6: 16px;
+  --space-7: 20px;
+  --space-8: 24px;
+  --space-9: 32px;
+  --space-10: 40px;
+  --space-11: 48px;
+  --space-12: 64px;
+  --space-13: 80px;
+  --space-14: 96px;
+
+  /* Raio */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 999px;
+
+  /* Elevação */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.35), 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.45), 0 2px 6px rgba(0, 0, 0, 0.3);
+  --shadow-overlay: 0 24px 64px rgba(0, 0, 0, 0.55), 0 4px 12px rgba(0, 0, 0, 0.4);
+  --inset-hairline: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --blur-overlay: blur(20px);
+
+  /* Movimento */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 120ms;
+  --duration-normal: 180ms;
+  --duration-slow: 260ms;
+}
